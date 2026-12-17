@@ -17,8 +17,8 @@
 #
 # Take log directory from user in the CLI  and ask for new directory and name for the tar file
 logpath="$1"
-read -p "Insert New Directory for the '.tar' file: " tarpath
-read -p "Insert the name for the new '.tar' file: " nametar
+read -p -r "Insert New Directory for the '.tar' file: " tarpath
+read -p -r "Insert the name for the new '.tar' file: " nametar
 
 #Date to put in the file name and directory .txt file
 date=$(date '+%Y-%m-%d--%H-%M-%S')
