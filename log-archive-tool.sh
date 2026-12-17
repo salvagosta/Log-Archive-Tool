@@ -19,6 +19,8 @@
 logpath="$1"
 read -r -p "Insert New Directory for the '.tar' file: " tarpath
 read -r -p "Insert the name for the new '.tar' file: " nametar
+# Converte "~" iniziale nel percorso reale della tua Home (/home/utente)
+tarpath="${tarpath/#\~/$HOME}"
 
 #Date to put in the file name and directory .txt file
 date=$(date '+%Y-%m-%d--%H-%M-%S')
