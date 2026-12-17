@@ -31,7 +31,7 @@ mkdir -p "$tarpath" #this create the directory
 cd "$logpath" || exit #move to directory where logs are
 tar -czvf "${nametar}"_"${date}".tar.gz ./*.log #create the tar file with logs
 mv -v "${nametar}"_"${date}".tar.gz --target-directory="$tarpath" #move tar file to other directory
-cd "$tarpath" && echo  "$date" > date_and_time_archive.txt #log of .tar creation
+cd "$tarpath" && echo  "$date" >> date_and_time_archive.txt #log of .tar creation
 
  
 #############################################------ABORTED CODE-----########################################################
