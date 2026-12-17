@@ -1,3 +1,4 @@
+#!/bin/bash
 # Log-archive-tool from roadmap.sh
 #
 # The tool should:
@@ -14,9 +15,6 @@
 # C) The tool should log the date and time of the
 #    archive to a file;
 #
-
-#!/bin/bash
-
 # Take log directory from user in the CLI  and ask for new directory and name for the tar file
 logpath="$1"
 read -p "Insert New Directory for the '.tar' file: " tarpath
